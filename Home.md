@@ -14,3 +14,7 @@
 
 ### Диаграмма вариантов использования
 ![4](https://user-images.githubusercontent.com/62178063/208255306-8afd2b93-c3b5-40e3-bcbb-11ed95b4af65.jpg)
+
+### Диаграмма последовательности
+![5](https://user-images.githubusercontent.com/62178063/208255356-c9def89d-4cac-4364-9939-b9482093d710.jpg)
+
